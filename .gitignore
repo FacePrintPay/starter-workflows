@@ -1,1 +1,5 @@
-script/**/node_modules
+script/**/node_modules.vercel
+node_modules/
+*.bak
+*.log
+__pycache__/
